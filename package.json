@@ -1,0 +1,21 @@
+{
+  "name": "five-rewinds",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An interactive 2026 archive, told through five tiny decisions.",
+  "scripts": {
+    "test": "node --test qa/*.test.cjs",
+    "fonts": "node tools/fonts.cjs",
+    "lint": "eslint docs qa tools"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@fontsource-variable/bricolage-grotesque": "6.0.3",
+    "@fontsource-variable/dm-sans": "6.0.2",
+    "@fontsource/ibm-plex-mono": "6.0.2",
+    "axe-core": "4.14.1",
+    "eslint": "10.17.0",
+    "globals": "17.15.1",
+    "prettier": "3.10.3"
+  }
+}
